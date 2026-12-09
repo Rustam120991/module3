@@ -3,7 +3,7 @@ from pathlib import Path
 import pandas as pd
 
 BASE = Path(__file__).resolve().parents[1]
-df = pd.read_csv(BASE / "module3" / "sales.csv", parse_dates=["date"])
+df = pd.read_csv(BASE / "sales.csv", parse_dates=["date"])
 
 result = (
     df.groupby("city", as_index=False)
