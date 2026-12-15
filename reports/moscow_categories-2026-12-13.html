@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Категории Москвы: где просадка</title>
+<style>
+  :root{--ink:#14202e;--muted:#66788c;--line:#d8e0e8;--accent:#2563eb;--bg:#f4f6f9;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 system-ui,-apple-system,"Segoe UI",sans-serif}
+  .wrap{max-width:960px;margin:0 auto;padding:32px 20px 56px}
+  h1{font-size:28px;line-height:1.2;margin:0 0 6px}
+  .sub{color:var(--muted);margin:0 0 24px}
+  h2{font-size:19px;margin:32px 0 12px}
+  .conclusion{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--accent);border-radius:10px;padding:16px 20px;font-size:17px}
+  .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px}
+  .kpi{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .kpi span{display:block;color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em}
+  .kpi b{display:block;font-size:26px;line-height:1.25;margin:4px 0 2px}
+  .kpi i{font-style:normal;font-size:13px;font-weight:600}
+  .kpi i.up{color:#178a4c}
+  .kpi i.down{color:#c4362b}
+  .bar-row{display:grid;grid-template-columns:170px 1fr 110px;gap:10px;align-items:center;margin:8px 0;font-size:14px}
+  .bar-track{background:var(--card);border:1px solid var(--line);border-radius:6px;height:20px;overflow:hidden}
+  .bar-fill{background:var(--accent);height:100%}
+  .bar-value{text-align:right;font-weight:600}
+  table{width:100%;border-collapse:collapse;background:var(--card);border:1px solid var(--line);border-radius:10px;overflow:hidden}
+  th,td{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line)}
+  th{background:#eef2f7;font-size:13px;text-transform:uppercase;letter-spacing:.04em;color:var(--muted)}
+  tr:last-child td{border-bottom:none}
+  td.num,th.num{text-align:right}
+  .meta{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:6px 20px}
+  .meta li{margin:8px 0}
+  .limits{color:var(--ink)}
+  footer{color:var(--muted);font-size:13px;margin-top:32px}
+</style>
+</head>
+<body>
+<main class="wrap">
+
+  <h1>Категории Москвы: где просадка</h1>
+  <p class="sub">Москва vs среднее остальных 4 городов · январь — июнь 2026 · 360 строк</p>
+
+  <h2>Вывод</h2>
+  <div class="conclusion"><p>Проседают Молоко и Творог: по −64 657 (−21.9%) и −64 514 (−23.2%) к среднему по остальным городам, вместе — 84% чистого отставания Москвы (−153 158 за полугодие). Кефир отстаёт меньше (−42 500, −14.4%), а Сыр не проседает (+18 512, +7.1% выше среднего). В динамике «июнь к январю» внутри Москвы Творог −56.0% и Молоко −16.9% — просадка не закрыта к концу полугодия. Действие: разбирать Творог и Молоко в Москве по объёму (qty) и ценовому миксу; Сыр и Кефир в июне уже на уровне января или выше.</p></div>
+
+  <h2>Ключевые показатели</h2>
+  <div class="kpis">
+    <div class="kpi"><span>Москва итого</span><b>976 273</b><i class="down">доля 17.8% · −13.6% к среднему остальных</i></div>
+    <div class="kpi"><span>Молоко: отставание</span><b>−64 657</b><i class="down">−21.9% к среднему остальных</i></div>
+    <div class="kpi"><span>Творог: отставание</span><b>−64 514</b><i class="down">−23.2% · июнь к январю −56.0%</i></div>
+    <div class="kpi"><span>Сыр: выше среднего</span><b>+18 512</b><i class="up">+7.1% к среднему остальных</i></div>
+  </div>
+
+  <h2>Выручка Москвы по категориям</h2>
+  <div class="bars">
+    <div class="bar-row">
+      <div>Сыр</div>
+      <div class="bar-track"><div class="bar-fill" style="width:100%"></div></div>
+      <div class="bar-value">279 565</div>
+    </div>
+    <div class="bar-row">
+      <div>Кефир</div>
+      <div class="bar-track"><div class="bar-fill" style="width:90%"></div></div>
+      <div class="bar-value">252 502</div>
+    </div>
+    <div class="bar-row">
+      <div>Молоко</div>
+      <div class="bar-track"><div class="bar-fill" style="width:82%"></div></div>
+      <div class="bar-value">230 636</div>
+    </div>
+    <div class="bar-row">
+      <div>Творог</div>
+      <div class="bar-track"><div class="bar-fill" style="width:76%"></div></div>
+      <div class="bar-value">213 570</div>
+    </div>
+  </div>
+
+  <h2>Отставание Москвы от среднего по остальным городам</h2>
+  <table>
+    <thead>
+      <tr><th>Категория</th><th class="num">Москва</th><th>Разница к среднему остальных · динамика июня</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Молоко</td><td class="num">230 636</td><td>−64 657 (−21.9%) · среднее остальных 295 293 · июнь к январю −16.9%</td></tr>
+      <tr><td>Творог</td><td class="num">213 570</td><td>−64 514 (−23.2%) · среднее остальных 278 084 · июнь к январю −56.0%</td></tr>
+      <tr><td>Кефир</td><td class="num">252 502</td><td>−42 500 (−14.4%) · среднее остальных 295 002 · июнь к январю +30.3%</td></tr>
+      <tr><td>Сыр</td><td class="num">279 565</td><td>+18 512 (+7.1%) · среднее остальных 261 052 · июнь к январю −0.7%</td></tr>
+    </tbody>
+  </table>
+
+  <h2>Как считали</h2>
+  <div class="meta">
+    <ul>
+      <li><strong>Источник данных:</strong> sales.csv (360 строк данных, 5 городов × 4 категории); просадка = выручка Москвы минус среднее остальных 4 городов по категории за весь период</li>
+      <li><strong>Скрипт:</strong> scripts/moscow_categories.py</li>
+      <li><strong>Период:</strong> 2026-01-05 — 2026-06-25 (18 срезов: 5/15/25 число каждого месяца, 6 месяцев)</li>
+    </ul>
+  </div>
+
+  <h2>Ограничения</h2>
+  <p class="limits">Сравнение описательное, без статистической проверки значимости: среднее по четырём остальным городам скрывает разброс между ними. Выручка = qty × цена, а цена (revenue/qty) принимает только значения 89/120/145/210 и не зависит от категории (средняя по категориям Москвы — 130.1–138.2 как следствие ценового микса, а не тарифов), поэтому отставание по выручке нельзя автоматически относить к спросу — нужен отдельный разбор qty и микса цен. В sales.csv только 18 срезов дат (5/15/25 число), а не все дни периода; валюта и НДС не указаны, возвраты и скидки отсутствуют как поля. Охват ограничен пятью городами и четырьмя категориями из файла.</p>
+
+  <footer>Отчёт сформирован 2026-12-13 по шаблону html-report.</footer>
+
+</main>
+</body>
+</html>
