@@ -58,5 +58,8 @@
       "resource": "sales.csv",
       "effect": "deny"
     }
+  ],
+  "policies": [
+    { "action": "tool.use", "resource": "shell:sudo *", "effect": "deny" }
   ]
 }
