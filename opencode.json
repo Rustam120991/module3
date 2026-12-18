@@ -57,6 +57,11 @@
       "action": "edit",
       "resource": "sales.csv",
       "effect": "deny"
+    },
+    {
+      "action": "edit",
+      "resource": "data/sales.csv",
+      "effect": "deny"
     }
   ],
   "policies": [
